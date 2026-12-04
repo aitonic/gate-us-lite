@@ -3,8 +3,8 @@
 proxies:
   - name: "US-P01-WideOpenWest Finance LLC"
     type: openvpn
-    server: "67.149.59.86"
-    port: 1564
+    server: "69.73.45.141"
+    port: 1578
     proto: tcp
     udp: false
     ca: |
